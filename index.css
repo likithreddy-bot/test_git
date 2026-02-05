@@ -1,0 +1,16 @@
+.card {
+    background-color: lightblue;
+    text-align: center;
+}
+
+.main heading {
+    color: blue;
+    font-family: "Lobster";
+}
+
+.para {
+    color: grey;
+    font-family: "Lobster";
+    font-size: 50PX;
+    font-style: italic;
+    text-decoration: underline;
